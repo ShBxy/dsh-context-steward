@@ -90,4 +90,3 @@ This is a single-environment observation, not a performance claim on other model
 
 ## Directory listing authorization
 
-本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
