@@ -19,6 +19,12 @@ Or install the untouched v0.2.0 package tarball attached to the kit release:
 dsh plugin --profile <name> add https://github.com/ShBxy/dsh-longrun-kit/releases/download/v0.2.0/dsh-context-steward-0.2.0.tgz
 ```
 
+Or install directly from the public GitHub repository:
+
+```sh
+dsh plugin --profile web add github:ShBxy/dsh-context-steward
+```
+
 This package is **not published to npm**. The code is MIT licensed; optional installation or customization help is available through the independent [DSH Longrun services page](https://shbxy.github.io/dsh-longrun-service/).
 
 The `standard` preset in the tested Web profile already mounts the shipped compaction tools. With a 1,000,000-token window the default policy may wait much longer than a budget-conscious operator wants. This steward adds an earlier guard and a way to ask for compaction on demand.
@@ -81,3 +87,7 @@ This is a single-environment observation, not a performance claim on other model
 ## Files
 
 `index.js`, `cordis.patch.yml`, `locale/en.json`, `locale/zh.json`, `icon.svg`, `package.json`, `README.md`, `LICENSE`.
+
+## Directory listing authorization
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
